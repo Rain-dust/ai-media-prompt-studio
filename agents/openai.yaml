@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Media Prompt Studio"
+  short_description: "Browser-first image/video prompt workflow"
+  default_prompt: "Use $ai-media-prompt-studio to turn my rough video idea into image prompts, review notes, storyboard prompts, and an editing plan."
